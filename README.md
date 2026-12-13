@@ -3,7 +3,7 @@
 
 # Hi there, I'm Youssef ElDawey 👋
 
-### Machine Learning | Deep Learning | Computer Vision | NLP
+### Machine Learning | Deep Learning | Computer Vision | NLP | Generative AI
 
 *Artificial Intelligence Science Student @ Galala University, Egypt 🇪🇬*
 
@@ -14,20 +14,51 @@
 
 ---
 
+
 ## 💫 About Me
 
 - 🎓 Artificial Intelligence Science student at **Galala University**.
-- 🤖 Passionate about Machine Learning, Deep Learning, Computer Vision, and Natural Language Processing.
+- 🤖 Passionate about Machine Learning, Deep Learning, Computer Vision, Natural Language Processing, and Generative AI.
 - 📊 Experienced in building end-to-end machine learning pipelines, from data exploration and preprocessing to model training, evaluation, and application development.
 - 🧠 Hands-on experience with supervised learning, unsupervised learning, neural networks, and transformer fine-tuning.
-- 👁️ Building computer vision applications involving object detection, face recognition, image processing, and real-time hand tracking.
-- 💬 Developing NLP solutions using traditional machine learning, recurrent neural networks, and pretrained transformers.
-- 🌐 Building interactive AI applications and dashboards using Streamlit, Flask, and Tkinter.
-- 🚀 Interested in turning real-world problems into practical, data-driven solutions.
+- 👁️ Building computer vision applications involving object detection, face recognition, image processing, OCR, and real-time hand tracking.
+- 💬 Developing NLP solutions using traditional machine learning, recurrent neural networks, pretrained transformers, and semantic search.
+- ✨ Building Generative AI applications using Large Language Models, Retrieval-Augmented Generation (RAG), LangChain, and prompt engineering.
+- 🔗 Integrating multiple AI models into unified intelligent applications.
+- 🌐 Developing and deploying interactive AI applications using Streamlit, Flask, and Tkinter.
+- 🚀 Interested in turning real-world problems into practical, intelligent, and data-driven solutions.
+
 
 ---
 
 ## 💻 Tech Stack
+
+
+### Generative AI, LLMs & Retrieval-Augmented Generation
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge)
+![GPT OSS](https://img.shields.io/badge/GPT--OSS_120B-412991?style=for-the-badge)
+![Qwen](https://img.shields.io/badge/Qwen_2.5-615CED?style=for-the-badge)
+![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-FFD21E?style=for-the-badge)
+![FAISS](https://img.shields.io/badge/FAISS-009688?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-007ACC?style=for-the-badge)
+![MiniLM](https://img.shields.io/badge/MiniLM-00897B?style=for-the-badge)
+
+### Document Intelligence & OCR
+
+![Tesseract](https://img.shields.io/badge/Tesseract_OCR-4285F4?style=for-the-badge)
+![pypdf](https://img.shields.io/badge/pypdf-B30B00?style=for-the-badge)
+![Regex](https://img.shields.io/badge/Regex-555555?style=for-the-badge)
+
+### Data Engineering & Deployment
+
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
+![Apache Parquet](https://img.shields.io/badge/Apache_Parquet-50ABF1?style=for-the-badge)
+![Hugging Face Hub](https://img.shields.io/badge/Hugging_Face_Hub-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Streamlit Cloud](https://img.shields.io/badge/Streamlit_Cloud-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![uv](https://img.shields.io/badge/uv-DE5FE9?style=for-the-badge)
+
 
 ### Programming & Web Development
 
@@ -90,37 +121,52 @@
 
 ---
 
+
 ## 🧠 Core Technical Skills
 
 | Domain | Skills & Techniques |
 |---|---|
 | Machine Learning | Classification, Regression, Clustering, Supervised & Unsupervised Learning, Ensemble Learning |
 | ML Algorithms | Logistic Regression, SVM, Decision Tree, Random Forest, Gradient Boosting, Extra Trees, XGBoost, K-Means |
-| Data Preprocessing | Missing Value Imputation, Duplicate Removal, Outlier Handling, Label Encoding, One-Hot Encoding, Feature Scaling |
+| Data Preprocessing | Missing Value Imputation, Duplicate Removal, Label Encoding, One-Hot Encoding, Feature Scaling, Class Weighting |
 | Feature Engineering | Feature Extraction, Feature Transformation, PCA, Dimensionality Reduction |
 | Model Optimization | GridSearchCV, Cross-Validation, Stratified Splitting, Hyperparameter Tuning, Early Stopping |
-| Model Evaluation | Accuracy, Precision, Recall, F1-Score, ROC-AUC, Confusion Matrix, MAE, RMSE, R², Silhouette Score |
-| Deep Learning | Simple RNN, LSTM, BiLSTM, Embedding Layers, Dense Layers, Dropout, Adam, Softmax |
-| Natural Language Processing | Text Cleaning, Tokenization, Lemmatization, Stopword Removal, TF-IDF, N-grams, Word Embeddings, Sequence Padding |
+| Model Evaluation | Accuracy, Precision, Recall, Macro F1, Weighted F1, ROC-AUC, Confusion Matrix, MAE, RMSE, R², Silhouette Score |
+| Deep Learning | Simple RNN, LSTM, BiLSTM, Embedding Layers, Dense Layers, Dropout, Adam, SGD, ReLU, Softmax |
+| Traditional NLP | Text Cleaning, Tokenization, Lemmatization, Stopword Removal, Negation Preservation, TF-IDF, N-grams, Contraction Expansion |
+| Text Representation | Word Embeddings, Sentence Embeddings, Sequence Encoding, Padding, Truncation, Subword Tokenization |
 | Transformers | DistilBERT, Transfer Learning, Fine-Tuning, AutoTokenizer, Attention Masks, Hugging Face Trainer |
+| Large Language Models | GPT-OSS 120B, Qwen 2.5 3B Instruct, Instruction-Based Generation, LLM Inference |
+| Generative AI | Prompt Engineering, Context-Grounded Generation, Structured JSON Outputs, Complaint Summarization |
+| RAG | Document Loading, Text Chunking, Overlapping Chunks, Vector Indexing, Context Retrieval, Source Inspection |
+| Semantic Search | Sentence Transformers, MiniLM, FAISS, Cosine Similarity, Top-K Retrieval |
+| Conversational AI | Intent Detection, Extractive Question Answering, Conversation History, Context-Aware Retrieval, Fallback Handling |
 | Computer Vision | Object Detection, Face Recognition, Hand Landmark Detection, Gesture Recognition, Real-Time Webcam Processing |
-| Digital Image Processing | Denoising, CLAHE, Contrast Enhancement, Sharpening, Image Resizing |
-| Application Development | Interactive Dashboards, Desktop GUIs, REST APIs, Database Integration, Model Inference |
+| Digital Image Processing | Denoising, CLAHE, Contrast Enhancement, Sharpening, Bicubic Interpolation, Gaussian Blur, Otsu Thresholding |
+| Document Intelligence | PDF Text Extraction, OCR, Tesseract, Document Metadata, Image-to-Text Processing |
+| Data Engineering | DuckDB, Parquet, CSV Processing, Data Sampling, Data Leakage Prevention |
+| AI System Integration | Multi-Model Pipelines, Confidence-Based Routing, Output Validation, Model Caching |
+| Application Development | Interactive Dashboards, Conversational Interfaces, Desktop GUIs, REST APIs, CLI, Database Integration |
 | Model Persistence | Joblib, Pickle, Keras Model Saving, JSON Configuration, Hugging Face save_pretrained |
+| Deployment & Reproducibility | Streamlit Community Cloud, Hugging Face Hub, Environment Variables, uv, Dependency Management |
+
 
 ---
+
 
 # 🚀 Projects Portfolio
 
 <div align="center">
 
-| Machine Learning | Computer Vision | NLP & Deep Learning | Software & Other |
+| Machine Learning | Computer Vision | NLP, DL & Generative AI | Software & Other |
 |:---:|:---:|:---:|:---:|
-| 6 Projects | 3 Projects | 2 Projects | 3 Projects |
+| 6 Projects | 3 Projects | 4 Projects | 3 Projects |
 
-**14 Projects Across Artificial Intelligence & Software Development**
+**16 Projects Across Artificial Intelligence & Software Development**
 
 </div>
+
+
 
 ---
 
@@ -389,7 +435,184 @@
 
 ---
 
-## 💬 Natural Language Processing & Deep Learning Projects
+
+## 💬 NLP, Deep Learning & Generative AI Projects
+
+### 🏦 [Resolve AI — Intelligent Banking Complaint Management](https://github.com/youssefeldawey0/Resolve-AI)
+
+> An end-to-end AI-powered banking complaint management system integrating deep learning, transformer-based classification, semantic retrieval, large language models, and optical character recognition into a unified interactive application.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square)
+![DistilBERT](https://img.shields.io/badge/DistilBERT-6A5ACD?style=flat-square)
+![Qwen](https://img.shields.io/badge/Qwen_2.5_3B-615CED?style=flat-square)
+![MiniLM](https://img.shields.io/badge/MiniLM-Sentence_Embeddings-009688?style=flat-square)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square)
+![Tesseract](https://img.shields.io/badge/Tesseract-OCR-4285F4?style=flat-square)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square)
+
+**Data Analysis & Preprocessing**
+
+- Extraction of 50,000 banking complaint records from the CFPB Consumer Complaints dataset using DuckDB and Parquet.
+- Duplicate narrative removal, conflicting label filtering, and product category consolidation.
+- Final dataset containing 38,832 unique processed complaints across nine product categories.
+- Stratified 70/15/15 training, validation, and testing split.
+- Data leakage prevention through processed-text overlap checks.
+- Regex-based text cleaning, tokenization, contraction expansion, stopword removal, negation preservation, and lemmatization.
+- Class imbalance analysis, oversampling experimentation, and balanced class weighting.
+
+**Deep Learning & Transformer Classification**
+
+- Keras Tokenizer, integer sequence encoding, padding, truncation, and trainable word embeddings.
+- Simple RNN and Bidirectional LSTM architectures.
+- Embedding layers, Dense layers, Dropout, ReLU, and Softmax activation.
+- Adam optimization, sparse categorical cross-entropy, and early stopping.
+- Fine-tuning pretrained DistilBERT for nine-class complaint classification.
+- Hugging Face AutoTokenizer, subword tokenization, and attention masks.
+- PyTorch-based transformer training using Hugging Face Trainer.
+- Best-checkpoint selection based on macro F1-score.
+
+**Model Performance**
+
+| Model | Test Accuracy |
+|---|---:|
+| Simple RNN | 57.24% |
+| Bidirectional LSTM | 78.20% |
+| Fine-tuned DistilBERT | **84.74%** |
+
+- DistilBERT Macro F1: **0.74**
+- DistilBERT Weighted F1: **0.85**
+- Independent held-out test set: 5,825 samples.
+
+**Semantic Search & Intent Detection**
+
+- Sentence embeddings using all-MiniLM-L6-v2.
+- Normalized 384-dimensional sentence representations.
+- Cosine similarity-based semantic matching.
+- Intent detection for FAQs, complaints, greetings, and out-of-scope requests.
+- Semantic retrieval from a fictional banking knowledge base.
+- Pretrained DistilBERT extractive question answering.
+- Confidence thresholds and fallback response handling.
+
+**Large Language Models & Generative AI**
+
+- Integration of Qwen 2.5 3B Instruct.
+- Instruction-based prompt engineering.
+- Complaint understanding and summarization.
+- Structured JSON response generation.
+- JSON schema and output validation.
+- Automatic retry and fallback mechanisms.
+- Missing-information identification and complaint readiness detection.
+- Local LLM inference with memory-efficient model loading.
+
+**OCR & Digital Image Processing**
+
+- Image-based complaint submission using Tesseract OCR.
+- Grayscale conversion and bicubic image upscaling.
+- Gaussian blur and Otsu thresholding.
+- Extracted text normalization and basic redaction.
+- User review of OCR-generated text before submission.
+
+**System Integration & Application Development**
+
+- Unified multi-model NLP and LLM pipeline.
+- Confidence-based complaint classification and simulated department routing.
+- Manual review for uncertain predictions.
+- Explicit complaint submission confirmation.
+- Unique complaint IDs and CSV-based tracking.
+- Password-gated administrative dashboard.
+- Complaint category statistics, department analytics, and status management.
+- Interactive dark-mode Streamlit interface.
+- Cached model loading and reusable inference components.
+- Separate runtime model hosting on Hugging Face Hub.
+
+**Models & Algorithms:** Simple RNN, Bidirectional LSTM, DistilBERT, all-MiniLM-L6-v2, DistilBERT Extractive QA, Qwen 2.5 3B Instruct.
+
+**Technologies:** Python, Pandas, NumPy, DuckDB, Parquet, Scikit-learn, NLTK, Regex, Contractions, TensorFlow, Keras, PyTorch, Hugging Face Transformers, Hugging Face Datasets, Sentence Transformers, Hugging Face Hub, OpenCV, Tesseract OCR, Streamlit, CSV, JSON, Jupyter Notebook.
+
+**Evaluation Note:** The reported 84.74% accuracy measures complaint classification performance, not complete end-to-end routing accuracy.
+
+**Project Scope:** Academic prototype using fictional banking policies and simulated department routing.
+
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/youssefeldawey0/Resolve-AI)
+[![Hugging Face Models](https://img.shields.io/badge/Hugging_Face-Model_Artifacts-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/youssefeldawey/resolve-ai-models)
+
+---
+
+### 🎓 [AI Study Assistant — RAG with LangChain & Groq](https://github.com/youssefeldawey0/AI-Study-Assistant-RAG)
+
+> A conversational AI study assistant that enables users to upload lecture PDFs, ask questions, generate study materials, and inspect retrieved source passages using Retrieval-Augmented Generation (RAG).
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-Retrieval_Augmented_Generation-6A5ACD?style=flat-square)
+![GPT OSS](https://img.shields.io/badge/GPT--OSS-120B-412991?style=flat-square)
+![Groq](https://img.shields.io/badge/Groq_API-F55036?style=flat-square)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square)
+![FAISS](https://img.shields.io/badge/FAISS-Vector_Search-009688?style=flat-square)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square)
+![uv](https://img.shields.io/badge/uv-Package_Manager-DE5FE9?style=flat-square)
+
+**Document Processing & Indexing**
+
+- Multi-PDF lecture upload and document processing.
+- PDF text extraction using pypdf and PdfReader.
+- Page-level document metadata management.
+- Empty-page filtering.
+- RecursiveCharacterTextSplitter for document chunking.
+- Chunk size of 500 characters with 100-character overlap.
+- Local sentence embedding generation using all-MiniLM-L6-v2.
+- In-memory FAISS vector indexing.
+- Session-based vector index reuse.
+
+**Retrieval-Augmented Generation**
+
+- Naive RAG architecture using LangChain.
+- Semantic similarity search and top-K document retrieval.
+- Retrieval of up to three relevant document chunks per question.
+- Context-aware retrieval using the previous user question.
+- Integration of GPT-OSS 120B through the Groq API.
+- LangChain ChatOpenAI client with a Groq-compatible endpoint.
+- Context-grounded prompt engineering.
+- Response parsing using StrOutputParser.
+- Source metadata management outside the generation prompt.
+
+**Conversational AI**
+
+- Conversation history management.
+- Context-aware follow-up questions.
+- Support for the last three completed question-and-answer exchanges.
+- Lecture explanations, summaries, examples, and practice question generation.
+- Prompt-based handling of questions outside the supplied document context.
+- Conversation reset without rebuilding the current vector index.
+
+**Application Development & Deployment**
+
+- Interactive Streamlit conversational interface.
+- Multiple lecture PDF uploads.
+- Retrieved source inspection with filenames and PDF page numbers.
+- Expandable source passages for answer verification.
+- Terminal-based question-answering interface.
+- Shared retrieval and generation modules across both interfaces.
+- Modular Python application architecture.
+- Environment-variable-based API configuration.
+- Reproducible dependency management using uv, pyproject.toml, and uv.lock.
+- Public deployment on Streamlit Community Cloud.
+
+**Models & Architecture:** GPT-OSS 120B, all-MiniLM-L6-v2, Naive RAG.
+
+**Technologies:** Python 3.12, LangChain, Hugging Face Embeddings, Sentence Transformers, FAISS, Groq API, pypdf, RecursiveCharacterTextSplitter, Streamlit, uv, CLI, Environment Variables, VS Code.
+
+**Evaluation Note:** The application includes manual validation examples and retrieved-source inspection. Comprehensive retrieval and answer-quality benchmarking remains future work.
+
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/youssefeldawey0/AI-Study-Assistant-RAG)
+[![Live Demo](https://img.shields.io/badge/Streamlit-Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://ai-study-assistant-rag-3cujibtj78cu6h2cwrcktq.streamlit.app/)
+
+---
+
 
 ### 🧠 [TweetSense — COVID-19 Sentiment Analysis](https://github.com/youssefeldawey0/COVID-19-Sentiment-Analysis)
 
@@ -625,14 +848,19 @@
 
 ---
 
+
 ## 🎯 Currently Learning
 
 - 🧠 Advanced Deep Learning architectures.
-- 💬 Large Language Models and modern NLP workflows.
-- 🤖 Advanced transformer fine-tuning and transfer learning.
+- 💬 Large Language Models and advanced NLP workflows.
+- ✨ Advanced Retrieval-Augmented Generation architectures.
+- 🔍 Semantic retrieval and vector search optimization.
+- 🤖 AI Agents and Agentic AI systems.
+- 🔗 Advanced LangChain workflows and LLM orchestration.
 - 👁️ Computer Vision and object detection techniques.
-- 📊 End-to-end AI system development.
-- 🚀 Machine Learning deployment and scalable AI applications.
+- 📊 LLM evaluation and end-to-end AI system development.
+- 🚀 Scalable AI application deployment and inference optimization.
+
 
 ---
 
